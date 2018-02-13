@@ -305,7 +305,7 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.command.cuff.bypass** - Allows command usage while cuffed
 
-**cmi.command.silent** - Allows to use** -s variable in commands to avoid sending feedback messages to target player
+**cmi.command.silent** - Allows to use -s variable in commands to avoid sending feedback messages to target player
 
 **cmi.command.ban.bypass** - Prevents player from being banned
 
