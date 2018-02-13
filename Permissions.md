@@ -1,6 +1,6 @@
 # CMI Permissions
 
-##Important notes:
+## Important notes:
 
 On this page you will find a list of CMI permissions. Please note you can always use /cmi checkperm <search> to look for a specific permission node. Additionally, if you have access `cmi.permisiononerror` you should be able to hover over the error message with your mouse to see the permission node.
 
