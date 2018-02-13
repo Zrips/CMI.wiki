@@ -173,7 +173,7 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.command.[commandname].cooldownbypass** - Allows to bypass command cooldown
 
-**cmi.command.armorstand.[updateitems plate size visible arms gravity glow invulnerable name interactable head body leftarm rightarm leftleg rightleg pos] - Allows to access particular armor stand editor features
+**cmi.command.armorstand.[updateitems plate size visible arms gravity glow invulnerable name interactable head body leftarm rightarm leftleg rightleg pos]** - Allows to access particular armor stand editor features
 
 **cmi.command.sendall.bypass** - To bypass sendall command
 
