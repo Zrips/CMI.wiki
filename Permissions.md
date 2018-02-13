@@ -1,13 +1,15 @@
 # CMI Permissions
 
 ##Important notes:
+
 On this page you will find a list of CMI permissions. Please note you can always use /cmi checkperm <search> to look for a specific permission node. Additionally, if you have access `cmi.permisiononerror` you should be able to hover over the error message with your mouse to see the permission node.
 
 A general rule of thumb, if you are trying to give permissions for a command the permission node is almost always `cmi.command.<command>`. Therefore, if you cannot find the permission that you are looking for, on this page, give that a test. 
 
 Finally, if you are trying to get the permission for a user to type at another user (e.g. /heal ToXiicalhebst) you should add `.others` to the end of the permission node. For this example you would use `cmi.command.heal.others`.
 
-List of permissions:
+## List of permissions:
+
 ```
 cmi.buttonteleport - Allows to teleport to target location when clicking on inventory edit GUI on location icon
 cmi.enderedit - Allows to edit ender chest of some one else
