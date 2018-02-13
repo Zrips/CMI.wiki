@@ -141,7 +141,7 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.viewrange** - Allows to have custom view range
 
-**cmi.viewrange.[range(1-15)]** - Defines custom view range
+**cmi.viewrange.[range1-15]** - Defines custom view range
 
 **cmi.dropspawner** - Allows for spawner to be dropped after its being broken
 
@@ -239,7 +239,7 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.command.glow.[colorname]** - Allows to change glow color
 
-**cmi.command.walkspeed.[range**0-10]** - Defines max walkspeed player can set
+**cmi.command.walkspeed.[range0-10]** - Defines max walkspeed player can set
 
 **cmi.command.tptoggle.bypass** - Allows teleportation to players with disabled teleportations
 
@@ -335,4 +335,4 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.command.ctext.[ctextname]** - Allows to see defined custom message
 
-**cmi.command.flyspeed.[range(1-10)]** - Defines max flight speed player can set
+**cmi.command.flyspeed.[range1-10]** - Defines max flight speed player can set
