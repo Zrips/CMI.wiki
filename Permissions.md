@@ -10,21 +10,21 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 ## List of permissions:
 
-**cmi.buttonteleport**** - Allows to teleport to target location when clicking on inventory edit GUI on location icon
+**cmi.buttonteleport** - Allows to teleport to target location when clicking on inventory edit GUI on location icon
 
-**cmi.enderedit**** - Allows to edit ender chest of some one else
+**cmi.enderedit** - Allows to edit ender chest of some one else
 
-**cmi.bedhome**** - Allows to set home location on interaction
+**cmi.bedhome** - Allows to set home location on interaction
 
-**cmi.actionbar.colors**** - Allows to use colors in actionbarmsg command
+**cmi.actionbar.colors** - Allows to use colors in actionbarmsg command
 
-**cmi.bossbar.colors**** - Allows to use colors in bossbarmsg command
+**cmi.bossbar.colors** - Allows to use colors in bossbarmsg command
 
-**cmi.me.colors**** - Allows to use colors in me command
+**cmi.me.colors** - Allows to use colors in me command
 
-**cmi.anvil.colors**** - Allows to use colors when renaming item
+**cmi.anvil.colors** - Allows to use colors when renaming item
 
-**cmi.title.colors**** - Allows to use colors in titlemsg command
+**cmi.title.colors** - Allows to use colors in titlemsg command
 
 **cmi.tag.color** - Tagged player name gets colorized
 
@@ -141,7 +141,7 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.viewrange** - Allows to have custom view range
 
-**cmi.viewrange.[range(**1-15)]** - Defines custom view range
+**cmi.viewrange.[range(1-15)]** - Defines custom view range
 
 **cmi.dropspawner** - Allows for spawner to be dropped after its being broken
 
