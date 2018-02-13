@@ -335,4 +335,4 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.command.ctext.[ctextname]** - Allows to see defined custom message
 
-**cmi.command.flyspeed.[range-1-10]** - Defines max flight speed player can set
+**cmi.command.flyspeed.[range(1-10)]** - Defines max flight speed player can set
