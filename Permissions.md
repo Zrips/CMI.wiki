@@ -283,6 +283,8 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.command.money.betweenworldgroups** - Allows money transfer between worlds
 
+**cmi.command.pweather** - Controls player weather
+
 **cmi.command.weather** - Controls server weather
 
 **cmi.command.time.edit** - Allows to manipulate time
