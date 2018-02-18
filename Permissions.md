@@ -285,6 +285,8 @@ Finally, if you are trying to get the permission for a user to type at another u
 
 **cmi.command.time.edit** - Allows to manipulate time
 
+**cmi.command.weather** - Controls server weather
+
 **cmi.command.inv.preventmodify** - Prevent inventory modifications by others
 
 **cmi.command.back.ondeath** - Allows returning to death location by using back command after death
