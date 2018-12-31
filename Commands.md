@@ -2,8 +2,11 @@
 For most of the commands, there is no difference if a player is online or not.
 [] - required 
 () - optional
+
 Some commands will have additional information about them, including extra permission nodes when using ? sign, in example /cmi alert ? will show some explanation on needed permission node not only usage.
+
 Some commands will have special variable -s which will prevent any message output after performing, allows for a silent command performance in case you need this. Needs to have cmi.command.silent permission node or it.
+
 For command permission nodes, check main page.
 
 /cmi actionbarmsg [playerName] [message] - Displays action bar message for target player
